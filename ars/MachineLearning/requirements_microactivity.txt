@@ -1,0 +1,23 @@
+# ======================================================
+# YOLOv11 Microactivity Detection Dependencies
+# ======================================================
+# This file contains all required Python packages to run
+# the microactivity_detector.py module locally or within
+# Sejma Sijarić’s AmbiguityResolutionSystem.
+#
+# Tested with Python 3.10–3.12 and Windows/Linux/macOS.
+# ======================================================
+
+# --- Core libraries ---
+numpy>=1.24
+pandas>=2.0                   # optional if CSV export is enabled
+
+# --- Computer Vision & ML ---
+opencv-python>=4.7.0
+ultralytics==8.3.110          # YOLOv11 (segmentation support)
+torch>=2.2.0                  # auto-installed with Ultralytics if missing
+tqdm>=4.65                 # optional for frame progress visualization
+matplotlib>=3.7            # optional for debug plotting
+
+# --- Optional Evaluation Tools ---
+scikit-learn>=1.3.0           # used for precision_score (debug only)

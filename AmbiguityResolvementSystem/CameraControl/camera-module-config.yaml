@@ -1,4 +1,0 @@
-# camera control configuration file
-
-camera_api:
-  SAVE_DIR: "../../MachineLearning/ml_api/captured_frames"
